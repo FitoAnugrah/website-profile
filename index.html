@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HMIF Universitas Siliwangi | Portal Interaktif</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'], },
+                    colors: { hmif: { 500: '#3b82f6', 600: '#2563eb', 900: '#0f172a', accent: '#06b6d4' } },
+                    animation: { 'blob': 'blob 7s infinite', },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased overflow-x-hidden selection:bg-hmif-accent selection:text-white">
+
+    <nav class="fixed w-full z-50 transition-all duration-500 backdrop-blur-lg bg-white/70 border-b border-white/20 shadow-sm" id="navbar">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-extrabold text-hmif-900 tracking-tight flex items-center group">
+            <img src="assets/logo-hmif.jpg" alt="Logo HMIF Unsil" class="h-10 w-10 md:h-12 md:w-12 mr-3 rounded shadow-sm group-hover:scale-110 transition duration-500 object-cover">
+             HMIF
+            </a>
+            
+            <ul class="hidden lg:flex space-x-6 text-sm font-bold text-gray-600">
+                <li><a href="#beranda" class="hover:text-hmif-600 relative group transition">Beranda<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-hmif-600 transition-all group-hover:w-full"></span></a></li>
+                <li><a href="#profil" class="hover:text-hmif-600 relative group transition">Profil<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-hmif-600 transition-all group-hover:w-full"></span></a></li>
+                <li><a href="#pengurus" class="hover:text-hmif-600 relative group transition">Pengurus<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-hmif-600 transition-all group-hover:w-full"></span></a></li>
+                <li><a href="#departemen" class="hover:text-hmif-600 relative group transition">Departemen<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-hmif-600 transition-all group-hover:w-full"></span></a></li>
+                <li><a href="#prestasi" class="hover:text-hmif-600 relative group transition">Prestasi<span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-hmif-600 transition-all group-hover:w-full"></span></a></li>
+            </ul>
+
+            <a href="#faq" class="hidden lg:block bg-hmif-900 text-white px-5 py-2 rounded-full text-sm font-bold hover:bg-hmif-600 transition transform hover:scale-105 shadow-lg shadow-gray-900/20">Info Maba</a>
+
+            <button id="mobile-menu-btn" class="lg:hidden text-gray-800 focus:outline-none text-2xl">
+                <i class="fa-solid fa-bars-staggered"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section id="beranda" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-gray-50">
+        <div class="absolute top-0 -left-4 w-72 h-72 bg-purple-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+        <div class="absolute top-0 -right-4 w-72 h-72 bg-blue-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
+        <div class="absolute -bottom-8 left-20 w-72 h-72 bg-cyan-300 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-4000"></div>
+        
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <div data-aos="fade-down" data-aos-duration="1000">
+                <span class="bg-white/50 backdrop-blur-md border border-gray-200 text-hmif-600 py-1.5 px-5 rounded-full text-sm font-extrabold tracking-widest uppercase mb-6 inline-block shadow-sm">HMIF Universitas Siliwangi</span>
+            </div>
+            
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 text-hmif-900 leading-tight tracking-tight" data-aos="zoom-in" data-aos-duration="1200" data-aos-delay="200">
+                Satu Ideologi, <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-hmif-600 to-hmif-accent typewrite" data-period="2000" data-type='[ "Satu Solidaritas.", "Inovasi Digital.", "Keluarga IT Unsil." ]'>
+                    <span class="wrap"></span>
+                </span>
+            </h1>
+            
+            <p class="text-lg md:text-xl text-gray-600 mb-10 max-w-2xl mx-auto font-medium leading-relaxed" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                Mengkoneksikan inovasi, baris kode, dan solidaritas dalam satu ekosistem pergerakan mahasiswa yang progresif.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
+                <a href="#profil" class="bg-hmif-600 hover:bg-hmif-900 text-white px-8 py-4 rounded-full font-bold transition-all duration-300 transform hover:-translate-y-2 shadow-[0_10px_40px_-10px_rgba(37,99,235,0.7)]">Mulai Menjelajah <i class="fa-solid fa-arrow-down ml-2 animate-bounce"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="statistik" class="py-16 bg-hmif-900 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x divide-gray-700/50">
+                <div data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-4xl md:text-5xl font-extrabold text-white mb-2"><span class="counter" data-target="6">0</span></h3>
+                    <p class="text-hmif-accent font-semibold tracking-wider text-sm uppercase">Departemen</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-4xl md:text-5xl font-extrabold text-white mb-2"><span class="counter" data-target="45">0</span>+</h3>
+                    <p class="text-hmif-accent font-semibold tracking-wider text-sm uppercase">Program Kerja</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="text-4xl md:text-5xl font-extrabold text-white mb-2"><span class="counter" data-target="300">0</span>+</h3>
+                    <p class="text-hmif-accent font-semibold tracking-wider text-sm uppercase">Mahasiswa Aktif</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="400">
+                    <h3 class="text-4xl md:text-5xl font-extrabold text-white mb-2"><span class="counter" data-target="22">0</span></h3>
+                    <p class="text-hmif-accent font-semibold tracking-wider text-sm uppercase">Tahun Berdiri</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="profil" class="py-24 bg-white relative">
+        <div class="container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-sm font-extrabold text-hmif-600 tracking-widest uppercase mb-2">Identitas Kami</h2>
+                    <h3 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-6">Sejarah & Visi Misi Himpunan</h3>
+                    <p class="text-gray-600 leading-relaxed mb-6 text-justify">
+                        Himpunan Mahasiswa Informatika (HMIF) didirikan sebagai wadah pemersatu seluruh mahasiswa Informatika di lingkungan Universitas Siliwangi. Kami lahir dari semangat kolektif untuk menciptakan ruang di mana logika pemrograman bertemu dengan kepekaan sosial, menjadikan mahasiswa tidak hanya unggul secara akademis (Hardskill), tetapi juga matang dalam berorganisasi (Softskill).
+                    </p>
+                    <div class="bg-blue-50 p-6 rounded-2xl border-l-4 border-hmif-600 mb-6">
+                        <h4 class="font-bold text-gray-900 mb-2">Visi HMIF:</h4>
+                        <p class="text-sm text-gray-700 italic">"Mewujudkan HMIF Universitas Siliwangi sebagai organisasi yang sinergis, inovatif, dan adaptif, serta menjadi fasilitator utama dalam pengembangan potensi mahasiswa Informatika yang berlandaskan Tridharma Perguruan Tinggi."</p>
+                    </div>
+                </div>
+
+                <div data-aos="fade-left" class="bg-gray-50 p-8 rounded-3xl border border-gray-100 shadow-sm relative overflow-hidden group">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-hmif-600/10 rounded-full -mr-10 -mt-10 transition-transform group-hover:scale-150 duration-700"></div>
+                    <h3 class="text-2xl font-extrabold text-gray-900 mb-6 relative z-10"><i class="fa-solid fa-shapes text-hmif-600 mr-2"></i> Filosofi Logo</h3>
+                    <ul class="space-y-4 relative z-10">
+                        <li class="flex items-start">
+                            <div class="w-8 h-8 rounded bg-white shadow flex items-center justify-center text-hmif-600 mt-1 mr-4 shrink-0"><i class="fa-solid fa-gear"></i></div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Roda Gigi (Gear)</h4>
+                                <p class="text-sm text-gray-500">Melambangkan pergerakan yang dinamis, kerja keras, dan identitas kami yang bernaung di bawah Fakultas Teknik.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-8 h-8 rounded bg-white shadow flex items-center justify-center text-hmif-600 mt-1 mr-4 shrink-0"><i class="fa-solid fa-network-wired"></i></div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Simpul Jaringan (Node)</h4>
+                                <p class="text-sm text-gray-500">Representasi dari teknologi informasi, serta ikatan silaturahmi yang saling terhubung antar anggota tanpa batas.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="w-8 h-8 rounded bg-white shadow flex items-center justify-center text-hmif-600 mt-1 mr-4 shrink-0"><i class="fa-solid fa-droplet"></i></div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Warna Biru Utama</h4>
+                                <p class="text-sm text-gray-500">Menggambarkan profesionalisme, kedalaman ilmu pengetahuan, ketenangan dalam berpikir, dan wawasan yang luas.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pengurus" class="py-24 bg-gray-50 border-t border-gray-200">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16" data-aos="fade-right">
+                <div class="max-w-2xl">
+                    <h2 class="text-sm font-extrabold text-hmif-600 tracking-widest uppercase mb-2">Kabinet Berjalan</h2>
+                    <h3 class="text-4xl md:text-5xl font-extrabold text-gray-900">Badan Pengurus Harian</h3>
+                </div>
+                <p class="text-gray-500 mt-4 md:mt-0 font-medium">Ujung tombak kepemimpinan HMIF Unsil 2025 yang mengorkestrasikan seluruh elemen organisasi.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="group perspective" data-aos="flip-left" data-aos-delay="100">
+                    <div class="bg-white rounded-3xl p-8 text-center shadow-sm hover:shadow-2xl transition-all duration-500 border border-gray-100 transform group-hover:-translate-y-4">
+                        <div class="w-32 h-32 mx-auto rounded-full overflow-hidden mb-6 border-4 border-white shadow-lg relative">
+                            <img src="assets/kahim.jpg" alt="Fauzan Alvin M." class="w-full h-full object-cover object-top group-hover:scale-110 transition duration-500">
+                        </div>
+                        <h4 class="text-xl font-extrabold text-gray-900">Fauzan Alvin M.</h4>
+                        <p class="text-hmif-600 text-sm font-bold mb-4">Ketua Himpunan</p>
+                    </div>
+                </div>
+                <div class="group perspective" data-aos="flip-left" data-aos-delay="200">
+                    <div class="bg-white rounded-3xl p-8 text-center shadow-sm hover:shadow-2xl transition-all duration-500 border border-gray-100 transform group-hover:-translate-y-4">
+                        <div class="w-32 h-32 mx-auto rounded-full overflow-hidden mb-6 border-4 border-white shadow-lg relative">
+                            <img src="assets/wakahim.jpg" alt="Arul Misbahul K." class="w-full h-full object-cover object-top group-hover:scale-110 transition duration-500">
+                        </div>
+                        <h4 class="text-xl font-extrabold text-gray-900">Arul Misbahul K.</h4>
+                        <p class="text-hmif-600 text-sm font-bold mb-4">Wakil Ketua Himpunan</p>
+                    </div>
+                </div>
+                <div class="group perspective" data-aos="flip-left" data-aos-delay="300">
+                    <div class="bg-white rounded-3xl p-8 text-center shadow-sm hover:shadow-2xl transition-all duration-500 border border-gray-100 transform group-hover:-translate-y-4">
+                        <div class="w-32 h-32 mx-auto rounded-full overflow-hidden mb-6 border-4 border-white shadow-lg relative">
+                            <img src="assets/sekretaris.jpg" alt="Syeila Vadila M." class="w-full h-full object-cover object-top group-hover:scale-110 transition duration-500">
+                        </div>
+                        <h4 class="text-xl font-extrabold text-gray-900">Syeila Vadila M.</h4>
+                        <p class="text-hmif-600 text-sm font-bold mb-4">Sekretaris 1</p>
+                    </div>
+                </div>
+                <div class="group perspective" data-aos="flip-left" data-aos-delay="400">
+                    <div class="bg-white rounded-3xl p-8 text-center shadow-sm hover:shadow-2xl transition-all duration-500 border border-gray-100 transform group-hover:-translate-y-4">
+                        <div class="w-32 h-32 mx-auto rounded-full overflow-hidden mb-6 border-4 border-white shadow-lg relative">
+                            <img src="assets/bendahara.jpg" alt="Silmi Nindi P." class="w-full h-full object-cover object-top group-hover:scale-110 transition duration-500">
+                        </div>
+                        <h4 class="text-xl font-extrabold text-gray-900">Silmi Nindi P.</h4>
+                        <p class="text-hmif-600 text-sm font-bold mb-4">Bendahara</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="departemen" class="py-24 bg-gray-900 text-white relative">
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-hmif-900 clip-path-polygon skew-x-12 opacity-50 z-0"></div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="text-center mb-16" data-aos="zoom-in">
+                <h2 class="text-sm font-extrabold text-hmif-accent tracking-widest uppercase mb-2">Motor Penggerak</h2>
+                <h3 class="text-4xl md:text-5xl font-extrabold mb-4">6 Pintu Eksekusi (Departemen)</h3>
+                <p class="text-gray-400">Setiap departemen memiliki spesialisasi program kerja yang terstruktur.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-gray-800/80 backdrop-blur-sm p-8 rounded-2xl border border-gray-700 hover:border-hmif-accent hover:shadow-[0_0_30px_rgba(6,182,212,0.3)] transition-all duration-500" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fa-solid fa-users-gear text-4xl text-hmif-accent mb-6"></i>
+                    <h4 class="text-2xl font-bold mb-3">Kaderisasi</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4 border-b border-gray-700 pb-4">Penjaga gerbang karakter mahasiswa. Mengelola regenerasi dan latihan dasar kepemimpinan yang progresif.</p>
+                    <ul class="space-y-2 text-sm text-gray-300 font-medium">
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> Latihan Kepemimpinan (LKM)</li>
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> Orientasi Maba (OMBUS)</li>
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> Malam Keakraban (Makrab)</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800/80 backdrop-blur-sm p-8 rounded-2xl border border-gray-700 hover:border-hmif-accent hover:shadow-[0_0_30px_rgba(6,182,212,0.3)] transition-all duration-500" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fa-solid fa-laptop-code text-4xl text-hmif-accent mb-6"></i>
+                    <h4 class="text-2xl font-bold mb-3">Pendidikan</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4 border-b border-gray-700 pb-4">Laboratorium ide. Memfasilitasi pengembangan skill IT melalui bootcamp, workshop, dan kompetisi.</p>
+                    <ul class="space-y-2 text-sm text-gray-300 font-medium">
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> IT Bootcamp & Sertifikasi</li>
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> ICONIC IT (Lomba Nasional)</li>
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> Bimbingan Lomba Gemastik</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800/80 backdrop-blur-sm p-8 rounded-2xl border border-gray-700 hover:border-hmif-accent hover:shadow-[0_0_30px_rgba(6,182,212,0.3)] transition-all duration-500" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fa-solid fa-scale-balanced text-4xl text-hmif-accent mb-6"></i>
+                    <h4 class="text-2xl font-bold mb-3">Kastrad</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4 border-b border-gray-700 pb-4">Kajian strategis dan advokasi. Mata dan telinga mahasiswa untuk merespons dinamika kebijakan kampus.</p>
+                    <ul class="space-y-2 text-sm text-gray-300 font-medium">
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> Diskusi Publik & Polling</li>
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> Advokasi UKT & Akademik</li>
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> Rilis Kajian Isu Teknologi</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800/80 backdrop-blur-sm p-8 rounded-2xl border border-gray-700 hover:border-hmif-accent hover:shadow-[0_0_30px_rgba(6,182,212,0.3)] transition-all duration-500" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fa-solid fa-box-archive text-4xl text-hmif-accent mb-6"></i>
+                    <h4 class="text-2xl font-bold mb-3">Rumah Tangga</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4 border-b border-gray-700 pb-4">Pengelola inventaris, desain atribut (Korsa/PDH), dan memastikan kenyamanan sekretariat himpunan.</p>
+                    <ul class="space-y-2 text-sm text-gray-300 font-medium">
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> Pembuatan PDH / Korsa</li>
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> Inventarisasi Barang Himpunan</li>
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> Jadwal Piket Sekretariat</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800/80 backdrop-blur-sm p-8 rounded-2xl border border-gray-700 hover:border-hmif-accent hover:shadow-[0_0_30px_rgba(6,182,212,0.3)] transition-all duration-500" data-aos="fade-up" data-aos-delay="500">
+                    <i class="fa-solid fa-gamepad text-4xl text-hmif-accent mb-6"></i>
+                    <h4 class="text-2xl font-bold mb-3">Mikat</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4 border-b border-gray-700 pb-4">Menyalurkan bakat non-akademik di bidang E-Sports, Futsal, Basket, hingga ekspresi seni mahasiswa.</p>
+                    <ul class="space-y-2 text-sm text-gray-300 font-medium">
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> Turnamen E-Sports Internal</li>
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> Rutinan Futsal & Basket</li>
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> Informatics Art (Pentas Seni)</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800/80 backdrop-blur-sm p-8 rounded-2xl border border-gray-700 hover:border-hmif-accent hover:shadow-[0_0_30px_rgba(6,182,212,0.3)] transition-all duration-500" data-aos="fade-up" data-aos-delay="600">
+                    <i class="fa-solid fa-handshake text-4xl text-hmif-accent mb-6"></i>
+                    <h4 class="text-2xl font-bold mb-3">Eksternal</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-4 border-b border-gray-700 pb-4">Ekspansi relasi. Menghubungkan HMIF dengan dunia industri, alumni, dan himpunan universitas lain.</p>
+                    <ul class="space-y-2 text-sm text-gray-300 font-medium">
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> Studi Banding Himpunan (Stuba)</li>
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> Temu Warga (Silaturahmi Alumni)</li>
+                        <li><i class="fa-solid fa-caret-right text-hmif-accent mr-2"></i> Kunjungan Industri IT</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="prestasi" class="py-24 bg-hmif-900 border-t border-gray-800">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-sm font-extrabold text-hmif-accent tracking-widest uppercase mb-2">Wall of Fame</h2>
+                <h3 class="text-4xl md:text-5xl font-extrabold text-white mb-4">Panggung Prestasi</h3>
+                <p class="text-gray-400">Pencapaian luar biasa mahasiswa Informatika di kancah nasional dan internasional.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gradient-to-br from-gray-800 to-gray-900 p-8 rounded-2xl border border-gray-700 relative overflow-hidden group" data-aos="zoom-in" data-aos-delay="100">
+                    <i class="fa-solid fa-trophy absolute -right-6 -bottom-6 text-9xl text-white/5 group-hover:scale-110 transition duration-500"></i>
+                    <span class="text-yellow-400 text-xs font-bold uppercase tracking-wider mb-4 block"><i class="fa-solid fa-star mr-1"></i> Tingkat Nasional</span>
+                    <h3 class="text-2xl font-bold text-white mb-3">Juara 2 Nasional PIA</h3>
+                    <p class="text-gray-400 text-sm">Pekan Ilmiah Andalas dengan membawa inovasi cemerlang berupa Aplikasi Finansial "BANK SAKU".</p>
+                </div>
+                <div class="bg-gradient-to-br from-gray-800 to-gray-900 p-8 rounded-2xl border border-gray-700 relative overflow-hidden group" data-aos="zoom-in" data-aos-delay="200">
+                    <i class="fa-solid fa-medal absolute -right-6 -bottom-6 text-9xl text-white/5 group-hover:scale-110 transition duration-500"></i>
+                    <span class="text-yellow-400 text-xs font-bold uppercase tracking-wider mb-4 block"><i class="fa-solid fa-star mr-1"></i> Tingkat Nasional</span>
+                    <h3 class="text-2xl font-bold text-white mb-3">Juara 1 ENFICTION</h3>
+                    <p class="text-gray-400 text-sm">Memenangkan Infographic Competition bergengsi di tingkat nasional yang diselenggarakan di Universitas Udayana.</p>
+                </div>
+                <div class="bg-gradient-to-br from-gray-800 to-gray-900 p-8 rounded-2xl border border-gray-700 relative overflow-hidden group" data-aos="zoom-in" data-aos-delay="300">
+                    <i class="fa-solid fa-earth-asia absolute -right-6 -bottom-6 text-9xl text-white/5 group-hover:scale-110 transition duration-500"></i>
+                    <span class="text-hmif-accent text-xs font-bold uppercase tracking-wider mb-4 block"><i class="fa-solid fa-globe mr-1"></i> Tingkat ASEAN</span>
+                    <h3 class="text-2xl font-bold text-white mb-3">Top 4 WorldSkills ASEAN</h3>
+                    <p class="text-gray-400 text-sm">Peringkat 4 dalam Seleksi Nasional Information Network Cabling WorldSkills untuk region Asia Tenggara.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-24 bg-gray-50 border-t border-gray-200">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-sm font-extrabold text-hmif-600 tracking-widest uppercase mb-2">Pusat Bantuan</h2>
+                <h3 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">Frequently Asked Questions</h3>
+                <p class="text-gray-500">Pertanyaan yang paling sering diajukan seputar keanggotaan dan kemitraan.</p>
+            </div>
+            
+            <div class="space-y-4" data-aos="fade-up" data-aos-delay="200">
+                <details class="group bg-white rounded-2xl shadow-sm border border-gray-200 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex cursor-pointer items-center justify-between gap-1.5 p-6 text-gray-900 font-bold hover:text-hmif-600 transition">
+                        Apakah wajib bergabung dengan HMIF bagi Mahasiswa Baru?
+                        <span class="transition duration-300 group-open:-rotate-180"><i class="fa-solid fa-circle-chevron-down text-xl text-hmif-600"></i></span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-500 text-sm leading-relaxed border-t border-gray-100 pt-4 mt-2">
+                        Bergabung sebagai pengurus (BPH/Departemen) bersifat opsional melalui tahap seleksi. Namun, secara otomatis seluruh mahasiswa aktif prodi Informatika adalah anggota biasa keluarga besar HMIF. Mengikuti kegiatan Kaderisasi (LKM & OMBUS) sangat diwajibkan sebagai syarat kelulusan organisasi dan pendaftaran beasiswa/sidang skripsi di kemudian hari.
+                    </div>
+                </details>
+                
+                <details class="group bg-white rounded-2xl shadow-sm border border-gray-200 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex cursor-pointer items-center justify-between gap-1.5 p-6 text-gray-900 font-bold hover:text-hmif-600 transition">
+                        Kapan Open Recruitment kepengurusan diadakan?
+                        <span class="transition duration-300 group-open:-rotate-180"><i class="fa-solid fa-circle-chevron-down text-xl text-hmif-600"></i></span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-500 text-sm leading-relaxed border-t border-gray-100 pt-4 mt-2">
+                        Open Recruitment kepengurusan baru biasanya diadakan setelah pelaksanaan Musyawarah Mahasiswa (Mubes) atau di awal pergantian tahun ajaran baru (sekitar bulan Juni - Agustus). Prosesnya meliputi pemberkasan, wawancara, dan *screening* oleh Badan Pengurus Harian demisioner dan terpilih.
+                    </div>
+                </details>
+
+                <details class="group bg-white rounded-2xl shadow-sm border border-gray-200 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex cursor-pointer items-center justify-between gap-1.5 p-6 text-gray-900 font-bold hover:text-hmif-600 transition">
+                        Bagaimana cara mengajukan Media Partner atau Sponsorship?
+                        <span class="transition duration-300 group-open:-rotate-180"><i class="fa-solid fa-circle-chevron-down text-xl text-hmif-600"></i></span>
+                    </summary>
+                    <div class="px-6 pb-6 text-gray-500 text-sm leading-relaxed border-t border-gray-100 pt-4 mt-2">
+                        Kami sangat terbuka terhadap tawaran kerja sama baik berupa *Media Partner*, *Sponsorship* event, maupun Kunjungan Industri. Silakan ajukan proposal penawaran Anda melalui email resmi kami di <strong>informatika@unsil.ac.id</strong> atau hubungi langsung Departemen Eksternal via Direct Message Instagram @hmifunsil.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-950 text-gray-400 py-10 text-center">
+        <p class="text-sm font-medium">&copy; 2026 HMIF Universitas Siliwangi. Dikembangkan oleh <span class="text-hmif-accent font-bold">Fito Anugrah Nurzaman
+
+        </span>.</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
